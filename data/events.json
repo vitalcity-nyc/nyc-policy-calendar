@@ -1,23 +1,23 @@
 {
- "generated": "2026-12-25T16:55:43.620Z",
+ "generated": "2026-12-26T01:56:27.011Z",
  "window": {
-  "start": "2026-12-11",
-  "end": "2028-01-29"
+  "start": "2026-12-12",
+  "end": "2028-01-30"
  },
  "corpusSize": 282,
  "sources": [
   {
    "name": "Curated",
    "ok": true,
-   "count": 36,
-   "ms": 1,
+   "count": 35,
+   "ms": 3,
    "note": null
   },
   {
    "name": "Anniversaries",
    "ok": true,
    "count": 3,
-   "ms": 5,
+   "ms": 8,
    "note": null
   },
   {
@@ -29,53 +29,24 @@
   {
    "name": "City Record",
    "ok": true,
-   "count": 44,
-   "ms": 337,
+   "count": 43,
+   "ms": 520,
    "note": null
   },
   {
    "name": "Albany",
    "ok": true,
    "count": 0,
-   "ms": 526,
+   "ms": 525,
    "note": "the Legislature is out of session"
   }
  ],
  "counts": {
-  "major": 10,
-  "routine": 53,
+  "major": 9,
+  "routine": 52,
   "notable": 20
  },
  "events": [
-  {
-   "date": "2026-12-11",
-   "time": null,
-   "title": "Federal stopgap funding expires; shutdown risk",
-   "note": "The continuing resolution passed in September runs out at midnight. New York City is heavily exposed to disruptions in housing vouchers, Medicaid, transit and disaster aid.",
-   "strand": "budget",
-   "source": "Curated",
-   "sourceUrl": "https://www.aamc.org/advocacy-policy/washington-highlights/president-signs-continuing-resolution-extending-fy26-funding-december",
-   "significance": 66,
-   "why": [
-    "editorially judged"
-   ],
-   "approx": false,
-   "live": false,
-   "tier": "major"
-  },
-  {
-   "date": "2026-12-11",
-   "time": null,
-   "title": "List Appropriations, Fraud Investigator (31113) to Investigator (31105)",
-   "note": "Citywide Administrative Services",
-   "strand": "hearings",
-   "source": "Citywide Administrative Services",
-   "sourceUrl": "https://a856-cityrecord.nyc.gov/",
-   "significance": 20,
-   "why": [],
-   "live": true,
-   "tier": "routine"
-  },
   {
    "date": "2026-12-14",
    "time": null,
