@@ -1,16 +1,16 @@
 {
- "generated": "2027-01-01T17:48:05.236Z",
+ "generated": "2027-01-02T02:20:46.539Z",
  "window": {
-  "start": "2026-12-18",
-  "end": "2028-02-05"
+  "start": "2026-12-19",
+  "end": "2028-02-06"
  },
  "corpusSize": 282,
  "sources": [
   {
    "name": "Curated",
    "ok": true,
-   "count": 32,
-   "ms": 3,
+   "count": 31,
+   "ms": 2,
    "note": null
   },
   {
@@ -30,53 +30,24 @@
    "name": "Albany",
    "ok": true,
    "count": 0,
-   "ms": 554,
+   "ms": 381,
    "note": "the Legislature is out of session"
   },
   {
    "name": "City Record",
    "ok": true,
-   "count": 33,
-   "ms": 586,
+   "count": 32,
+   "ms": 3189,
    "note": null
   }
  ],
  "counts": {
-  "notable": 31,
-  "routine": 40,
+  "routine": 39,
+  "notable": 30,
   "major": 23,
   "marquee": 2
  },
  "events": [
-  {
-   "date": "2026-12-18",
-   "time": null,
-   "title": "Mangione's federal sentencing",
-   "note": "Luigi Mangione pleaded guilty to federal stalking counts in August; prosecutors are seeking a life sentence.",
-   "strand": "city-life",
-   "source": "Curated",
-   "sourceUrl": "https://www.pbs.org/newshour/nation/luigi-mangiones-state-murder-trial-postponed-indefinitely-as-double-jeopardy-fight-plays-out",
-   "significance": 62,
-   "why": [
-    "editorially judged"
-   ],
-   "approx": false,
-   "live": false,
-   "tier": "notable"
-  },
-  {
-   "date": "2026-12-18",
-   "time": null,
-   "title": "DCWP Automated Customer Service Comment Extension",
-   "note": "Consumer and Worker Protection",
-   "strand": "hearings",
-   "source": "Consumer and Worker Protection",
-   "sourceUrl": "https://a856-cityrecord.nyc.gov/",
-   "significance": 20,
-   "why": [],
-   "live": true,
-   "tier": "routine"
-  },
   {
    "date": "2026-12-21",
    "time": null,
